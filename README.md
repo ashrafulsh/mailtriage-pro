@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-[![CI](https://github.com/Srabon444/mailtriage-pro/actions/workflows/ci.yml/badge.svg?branch=dev)](https://github.com/Srabon444/mailtriage-pro/actions/workflows/ci.yml)
+[![CI](https://github.com/ashrafulsh/mailtriage-pro/actions/workflows/ci.yml/badge.svg?branch=dev)](https://github.com/ashrafulsh/mailtriage-pro/actions/workflows/ci.yml)
 
 ## About
 
@@ -15,13 +15,13 @@ Two layers vote on every email: a **keyword layer** and a **semantic similarity 
 reply and document. When they do not, a small local LLM may choose between their two candidates, or a person
 decides. Anything that looks like a complaint goes to a person.
 
-[![Walkthrough: 14 demo emails triaged, a review, the evaluation (1:17)](site/media/walkthrough-preview.gif)](https://srabon444.github.io/mailtriage-pro/#walkthrough)
+[![Walkthrough: 14 demo emails triaged, a review, the evaluation (1:17)](site/media/walkthrough-preview.gif)](https://ashrafulsh.github.io/mailtriage-pro/#walkthrough)
 
-<p align="center"><a href="https://srabon444.github.io/mailtriage-pro/#walkthrough">▶ Watch the walkthrough</a> · <a href="site/media/walkthrough.mp4">MP4 in this repo</a></p>
+<p align="center"><a href="https://ashrafulsh.github.io/mailtriage-pro/#walkthrough">▶ Watch the walkthrough</a> · <a href="site/media/walkthrough.mp4">MP4 in this repo</a></p>
 
 | | |
 | --- | --- |
-| [**System design**](https://srabon444.github.io/mailtriage-pro/) | Architecture, decision flow, database design and evaluation |
+| [**System design**](https://ashrafulsh.github.io/mailtriage-pro/) | Architecture, decision flow, database design and evaluation |
 | [**Rules**](mailtriage/rules.toml) | Categories, keywords, examples, reply templates and documents in one file |
 | [**License**](LICENSE) | MIT |
 
